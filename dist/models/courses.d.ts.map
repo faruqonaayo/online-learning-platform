@@ -1,0 +1,1 @@
+{"version":3,"file":"courses.d.ts","sourceRoot":"","sources":["../../src/models/courses.ts"],"names":[],"mappings":"AAAA,qBAAa,MAAM;IACjB,QAAQ,CAAC,UAAU,EAAE,MAAM,CAAC;IAC5B,KAAK,EAAE,MAAM,CAAC;gBAEF,UAAU,EAAE,MAAM,EAAE,KAAK,EAAE,MAAM;CAI9C"}
